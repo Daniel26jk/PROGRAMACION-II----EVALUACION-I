@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">Restaurant Taller 1</string>
+
+    <!-- ===== Platos ===== -->
+    <string name="pastel_choclo">Pastel de Choclo</string>
+    <string name="cazuela">Cazuela</string>
+
+    <!-- ===== Etiquetas comunes ===== -->
+    <string name="cantidad">Cant:</string>
+    <string name="subtotal_label">Subtotal:</string>
+    <string name="propina_label">Propina:</string>
+    <string name="total_label">Total:</string>
+    <string name="propina_switch">Incluir propina 10%</string>
+
+    <!-- ===== Precios (solo para referencia inicial) ===== -->
+    <string name="precio_pastel">12.000$</string>
+    <string name="precio_cazuela">10.000$</string>
+
+    <!-- ===== Textos genéricos ===== -->
+    <string name="logo_desc">Logo del restaurante</string>
+    <string name="placeholder_cantidad">0</string>
+    <string name="moneda">$</string>
+
+    <!-- ===== Resultados dinámicos (valores iniciales) ===== -->
+    <string name="subtotal_inicial">Subtotal: $0</string>
+    <string name="propina_inicial">Propina: $0</string>
+    <string name="total_inicial">Total: $0</string>
+</resources>

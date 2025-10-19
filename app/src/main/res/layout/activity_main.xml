@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".MainActivity">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="417dp"
+        android:layout_height="252dp"
+        android:layout_marginTop="4dp"
+        android:contentDescription="@string/logo_desc"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/imagen_de_whatsapp_2025_10_15_a_las_21_53_10_616baad2" />
+
+    <!-- ===== Plato 1: Pastel de Choclo ===== -->
+    <ImageView
+        android:id="@+id/imgPastelChoclo"
+        android:layout_width="170dp"
+        android:layout_height="135dp"
+        android:layout_marginTop="8dp"
+        android:contentDescription="@string/pastel_choclo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.078"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imgLogo"
+        app:srcCompat="@drawable/pastel_de_choclo_chileno" />
+
+    <TextView
+        android:id="@+id/tituloPastel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="24dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/pastel_choclo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.263"
+        app:layout_constraintStart_toEndOf="@id/imgPastelChoclo"
+        app:layout_constraintTop_toBottomOf="@id/imgLogo" />
+
+    <TextView
+        android:id="@+id/cantPastel"
+        android:layout_width="35dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="12dp"
+        android:fontFamily="sans-serif-condensed-light"
+        android:text="@string/cantidad"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.128"
+        app:layout_constraintStart_toEndOf="@id/imgPastelChoclo"
+        app:layout_constraintTop_toBottomOf="@id/tituloPastel" />
+
+    <EditText
+        android:id="@+id/cantidadPastel"
+        android:layout_width="87dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="12dp"
+        android:ems="10"
+        android:inputType="number"
+        android:hint="@string/placeholder_cantidad"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@id/tituloPastel"
+        app:layout_constraintTop_toBottomOf="@id/tituloPastel"
+        tools:text="2" />
+
+    <!-- Subtotal Pastel -->
+    <TextView
+        android:id="@+id/PrecioPastel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="@string/precio_pastel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.141"
+        app:layout_constraintStart_toEndOf="@id/imgPastelChoclo"
+        app:layout_constraintTop_toBottomOf="@id/tituloPastel" />
+
+    <TextView
+        android:id="@+id/subtotalPastelLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/subtotal_label"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@id/tituloPastel"
+        app:layout_constraintTop_toBottomOf="@id/PrecioPastel" />
+
+    <TextView
+        android:id="@+id/tvSubtotalPastel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/moneda"
+        app:layout_constraintStart_toEndOf="@id/subtotalPastelLabel"
+        app:layout_constraintTop_toTopOf="@id/subtotalPastelLabel"
+        android:layout_marginStart="8dp"/>
+
+    <!-- ===== Plato 2: Cazuela ===== -->
+    <ImageView
+        android:id="@+id/imgCazuela"
+        android:layout_width="170dp"
+        android:layout_height="135dp"
+        android:layout_marginTop="8dp"
+        android:contentDescription="@string/cazuela"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.078"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imgPastelChoclo"
+        app:srcCompat="@drawable/f3k5pqnpdnb5jddd6hjrk5atn4" />
+
+    <TextView
+        android:id="@+id/tituloCazuela"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/cazuela"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.14"
+        app:layout_constraintStart_toEndOf="@id/imgCazuela"
+        app:layout_constraintTop_toBottomOf="@id/imgPastelChoclo" />
+
+    <TextView
+        android:id="@+id/cantCazuela"
+        android:layout_width="35dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif-condensed-light"
+        android:text="@string/cantidad"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.128"
+        app:layout_constraintStart_toEndOf="@id/imgCazuela"
+        app:layout_constraintTop_toBottomOf="@id/tituloCazuela" />
+
+    <!-- Subtotal Cazuela -->
+    <EditText
+        android:id="@+id/cantidadCazuela"
+        android:layout_width="87dp"
+        android:layout_height="45dp"
+        android:ems="10"
+        android:hint="@string/placeholder_cantidad"
+        android:inputType="number"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.916"
+        app:layout_constraintStart_toEndOf="@id/tituloCazuela"
+        app:layout_constraintTop_toBottomOf="@id/tituloCazuela"
+        tools:text="2" />
+
+    <TextView
+        android:id="@+id/PrecioCazuela"
+        android:layout_width="55dp"
+        android:layout_height="23dp"
+        android:layout_marginTop="36dp"
+        android:text="@string/precio_cazuela"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.135"
+        app:layout_constraintStart_toEndOf="@id/imgCazuela"
+        app:layout_constraintTop_toBottomOf="@id/tituloCazuela" />
+
+    <TextView
+        android:id="@+id/subtotalCazuelaLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/subtotal_label"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@id/tituloCazuela"
+        app:layout_constraintTop_toBottomOf="@id/PrecioCazuela" />
+
+    <TextView
+        android:id="@+id/tvSubtotalCazuela"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/moneda"
+        app:layout_constraintStart_toEndOf="@id/subtotalCazuelaLabel"
+        app:layout_constraintTop_toTopOf="@id/subtotalCazuelaLabel"
+        android:layout_marginStart="8dp"/>
+
+    <!-- Linea Separador -->
+    <View
+        android:id="@+id/div1"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        app:layout_constraintTop_toBottomOf="@id/imgCazuela"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
+
+    <!-- Switch Propina -->
+
+    <!-- Totales -->
+
+    <Switch
+        android:id="@+id/swPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="140dp"
+        android:layout_marginTop="44dp"
+        android:text="@string/propina_switch"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtotalCazuela" />
+
+    <TextView
+        android:id="@+id/tvSubtotal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/subtotal_inicial"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/swPropina" />
+
+    <TextView
+        android:id="@+id/tvPropina"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/propina_inicial"
+        android:textAlignment="center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtotal" />
+
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/total_inicial"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPropina" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
